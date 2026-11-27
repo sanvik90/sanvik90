@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# Hi, I'm a Iker
+# Hi, I'm Iker
 
 ### Data analysis | Social research | Public policy
 
