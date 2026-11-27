@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# Hi, I'm a Data Analyst
+# Hi, I'm a Iker
 
 ### Data analysis | Social research | Public policy
 
@@ -32,7 +32,7 @@ I believe good data analysis goes beyond numbers: it requires sound methodologie
 
 
 
-# Hola, soy Analista de Datos
+# Hola, soy Iker
 
 ### Análisis de datos | Investigación social | Políticas públicas
 
